@@ -1,0 +1,6 @@
+{
+  "name": "Swiss Bitcoin Sovereign Vault",
+  "description": "An ultra-luxury, high-end single-screen Swiss Bitcoin Maximalist page with interactive BIP-39 key forging, live price calculators, block ledgers, network transactions signing, and custom retro command terminals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
